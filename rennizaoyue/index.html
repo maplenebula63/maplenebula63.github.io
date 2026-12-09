@@ -1,0 +1,796 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>任你糟_任你糟潮流辣味零食_任你糟麻辣零食品牌</title>
+<meta name="description" content="任你糟是一个主打麻辣鲜香与发酵风味的休闲零食品牌，提供糟辣、卤味、干拌等潮流辣味零食，坚持真材实料与独立小包装，让每一口都够味够爽。">
+<meta name="keywords" content="任你糟,任你糟辣味零食,任你糟麻辣零食,任你糟品牌">
+<link rel="preconnect" href="https://images.unsplash.com">
+<meta property="og:title" content="任你糟_任你糟潮流辣味零食_任你糟麻辣零食品牌">
+<meta property="og:description" content="任你糟，主打麻辣鲜香与发酵风味的休闲零食品牌，真材实料、独立小包装，越糟越有味。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#d7263d;
+  --brand-deep:#8f1124;
+  --accent:#f5a623;
+  --ink:#231427;
+  --ink-soft:#4a3a50;
+  --bg:#fff8f4;
+  --bg-alt:#fdece6;
+  --line:#f0d9d1;
+  --card:#ffffff;
+  --radius:18px;
+  --shadow:0 10px 30px rgba(143,17,36,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{margin:0;padding:0;list-style:none}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h1{font-size:clamp(1.9rem,4.2vw,3rem);letter-spacing:.02em}
+h2{font-size:clamp(1.4rem,2.8vw,2rem)}
+h3{font-size:clamp(1.1rem,1.8vw,1.25rem)}
+p{margin:0 0 1em}
+.container{width:min(92%,var(--maxw));margin-inline:auto}
+.section{padding:clamp(2.6rem,6vw,4.6rem) 0}
+.section-head{max-width:760px;margin-bottom:2rem}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:.22em;
+  color:var(--brand-deep);background:var(--bg-alt);
+  padding:.35em .9em;border-radius:999px;margin-bottom:.9em;font-weight:700;
+}
+.lead{color:var(--ink-soft);font-size:1.02rem}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,248,244,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0}
+.logo{
+  font-weight:900;font-size:1.3rem;letter-spacing:.04em;
+  color:var(--brand);display:flex;align-items:center;gap:.5rem;
+}
+.logo .dot{width:.62em;height:.62em;border-radius:50%;background:var(--accent);display:inline-block}
+.nav-links{display:flex;gap:1.4rem;align-items:center}
+.nav-links a{
+  font-size:.95rem;font-weight:600;color:var(--ink-soft);
+  padding:.3em 0;border-bottom:2px solid transparent;transition:color .2s,border-color .2s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{color:var(--brand);border-color:var(--brand);outline:none}
+.nav-toggle{
+  display:none;background:none;border:1px solid var(--line);border-radius:12px;
+  padding:.45em .7em;font-size:1.05rem;color:var(--ink);cursor:pointer;
+}
+.nav-toggle:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+@media(max-width:820px){
+  .nav-toggle{display:inline-block}
+  .nav-links{
+    position:absolute;left:0;right:0;top:100%;
+    flex-direction:column;align-items:flex-start;gap:0;
+    background:var(--bg);border-bottom:1px solid var(--line);
+    max-height:0;overflow:hidden;transition:max-height .28s ease;
+  }
+  .nav-links.open{max-height:340px}
+  .nav-links a{width:100%;padding:.9em 4%;border-bottom:1px solid var(--line)}
+}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 380px at 12% -10%,rgba(245,166,35,.22),transparent 70%),
+    radial-gradient(760px 340px at 92% 0%,rgba(215,38,61,.16),transparent 70%),
+    var(--bg);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.4rem,4vw,3.2rem);
+  align-items:center;padding:clamp(2.2rem,6vw,4.4rem) 0;
+}
+.hero h1 .hl{color:var(--brand)}
+.hero p{color:var(--ink-soft);font-size:clamp(.98rem,1.4vw,1.08rem);max-width:34em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.5em;
+  border-radius:999px;padding:.78em 1.6em;font-weight:700;font-size:.95rem;
+  border:2px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:var(--shadow)}
+.btn-primary:hover,.btn-primary:focus-visible{background:var(--brand-deep);transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--brand-deep);border-color:var(--line)}
+.btn-ghost:hover,.btn-ghost:focus-visible{border-color:var(--brand);color:var(--brand);transform:translateY(-2px)}
+.btn:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.hero-figure{
+  border-radius:26px;overflow:hidden;box-shadow:var(--shadow);
+  border:6px solid #fff;position:relative;
+}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover}
+.hero-badge{
+  position:absolute;bottom:14px;left:14px;background:rgba(255,255,255,.94);
+  border-radius:14px;padding:.5em .9em;font-size:.82rem;font-weight:700;color:var(--brand-deep);
+}
+.hero-stats{display:flex;gap:1.6rem;flex-wrap:wrap;margin-top:1.8rem}
+.hero-stats strong{display:block;font-size:1.5rem;color:var(--brand)}
+.hero-stats span{font-size:.85rem;color:var(--ink-soft)}
+@media(max-width:860px){.hero-grid{grid-template-columns:1fr}.hero-figure{order:-1}}
+
+/* 通用网格 */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem}
+@media(max-width:960px){.grid-3{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:640px){.grid-3,.grid-2{grid-template-columns:1fr}}
+
+.card{
+  background:var(--card);border-radius:var(--radius);border:1px solid var(--line);
+  box-shadow:0 4px 16px rgba(143,17,36,.05);
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+  overflow:hidden;
+}
+.card:hover,.card:focus-within{
+  transform:translateY(-5px);box-shadow:var(--shadow);border-color:#e7bfb4;
+}
+.card-body{padding:1.2rem 1.25rem 1.4rem}
+.card h3{margin-bottom:.4em}
+.card p{color:var(--ink-soft);font-size:.94rem;margin:0}
+.card img{aspect-ratio:16/10;object-fit:cover}
+.tag{
+  display:inline-block;font-size:.74rem;font-weight:700;color:var(--brand-deep);
+  background:var(--bg-alt);border-radius:999px;padding:.25em .75em;margin-bottom:.7em;
+}
+
+/* 筛选 */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.6rem}
+.chip{
+  border:1.5px solid var(--line);background:#fff;color:var(--ink-soft);
+  border-radius:999px;padding:.5em 1.1em;font-size:.88rem;font-weight:600;cursor:pointer;
+  transition:all .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.chip:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.hidden{display:none !important}
+
+/* 风味介绍 */
+.flavor-wrap{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+@media(max-width:860px){.flavor-wrap{grid-template-columns:1fr}}
+.flavor-list li{
+  display:flex;gap:.9rem;padding:1rem 0;border-bottom:1px dashed var(--line);
+}
+.flavor-list li:last-child{border-bottom:none}
+.flavor-num{
+  flex:0 0 auto;width:2.1rem;height:2.1rem;border-radius:50%;
+  background:var(--bg-alt);color:var(--brand-deep);font-weight:800;
+  display:grid;place-items:center;font-size:.9rem;
+}
+.flavor-list h3{margin-bottom:.15em}
+.flavor-list p{margin:0;font-size:.93rem;color:var(--ink-soft)}
+
+/* 时间线 */
+.timeline{position:relative;padding-left:1.6rem;border-left:2px solid var(--line)}
+.timeline li{position:relative;padding-bottom:1.6rem}
+.timeline li::before{
+  content:"";position:absolute;left:-2.05rem;top:.4rem;width:.85rem;height:.85rem;
+  border-radius:50%;background:var(--brand);border:3px solid var(--bg);
+  box-shadow:0 0 0 2px var(--brand);
+}
+.timeline h3{margin-bottom:.2em}
+.timeline .year{font-size:.82rem;font-weight:800;color:var(--accent);letter-spacing:.08em}
+.timeline p{margin:0;color:var(--ink-soft);font-size:.94rem}
+
+/* 评价 */
+.quote{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;display:flex;flex-direction:column;gap:.8rem;
+}
+.quote p{font-size:.95rem;color:var(--ink-soft);margin:0;flex:1}
+.quote .who{display:flex;align-items:center;gap:.7rem;font-size:.86rem;font-weight:700}
+.avatar{
+  width:2.3rem;height:2.3rem;border-radius:50%;background:var(--bg-alt);
+  color:var(--brand-deep);display:grid;place-items:center;font-weight:800;
+}
+
+/* 互动条 */
+.actions-row{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.2rem}
+.act-btn{
+  display:inline-flex;align-items:center;gap:.5em;cursor:pointer;
+  border:1.5px solid var(--line);background:#fff;border-radius:999px;
+  padding:.55em 1.15em;font-size:.88rem;font-weight:700;color:var(--ink-soft);
+  transition:all .18s;
+}
+.act-btn:hover{border-color:var(--brand);color:var(--brand)}
+.act-btn:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.act-btn.liked{background:var(--brand);border-color:var(--brand);color:#fff}
+.act-btn.saved{background:var(--accent);border-color:var(--accent);color:#3a2400}
+
+/* FAQ */
+.faq-item{border:1px solid var(--line);border-radius:14px;background:#fff;margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:1rem 1.1rem;font-size:1rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:focus-visible{outline:2px solid var(--brand);outline-offset:-2px}
+.faq-q .ind{color:var(--brand);font-weight:800;transition:transform .2s}
+.faq-item.open .ind{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .28s ease}
+.faq-a p{padding:0 1.1rem 1rem;margin:0;color:var(--ink-soft);font-size:.94rem}
+
+/* CTA */
+.cta{
+  background:linear-gradient(135deg,var(--brand-deep),var(--brand) 60%,#e2402f);
+  color:#fff;border-radius:24px;padding:clamp(1.8rem,5vw,3.2rem);text-align:center;
+  box-shadow:var(--shadow);
+}
+.cta h2{color:#fff}
+.cta p{color:rgba(255,255,255,.88);max-width:44em;margin-inline:auto}
+.cta .btn-primary{background:#fff;color:var(--brand-deep)}
+.cta .btn-primary:hover{background:var(--accent);color:#3a2400}
+
+/* footer */
+.site-footer{background:#2a1420;color:#e9d9df;padding:2.6rem 0 1.6rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+@media(max-width:800px){.footer-grid{grid-template-columns:1fr}}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.8em}
+.site-footer a{color:#e9d9df;font-size:.9rem;transition:color .18s}
+.site-footer a:hover{color:var(--accent)}
+.footer-list li{margin-bottom:.5em}
+.copyright{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1.1rem;
+  font-size:.82rem;color:rgba(233,217,223,.72);text-align:center;
+}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:26px;transform:translate(-50%,140%);
+  background:var(--ink);color:#fff;padding:.75em 1.4em;border-radius:999px;
+  font-size:.9rem;font-weight:600;z-index:99;transition:transform .3s ease;
+  box-shadow:0 10px 30px rgba(0,0,0,.25);max-width:88vw;text-align:center;
+}
+.toast.show{transform:translate(-50%,0)}
+
+/* back to top */
+.top-btn{
+  position:fixed;right:18px;bottom:18px;width:44px;height:44px;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:60;
+}
+.top-btn.show{opacity:1;pointer-events:auto}
+.top-btn:hover{transform:translateY(-3px)}
+.top-btn:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a href="#top" class="logo" aria-label="任你糟首页"><span class="dot" aria-hidden="true"></span>任你糟</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">☰ 菜单</button>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#story">品牌故事</a></li>
+        <li><a href="#flavor">风味体系</a></li>
+        <li><a href="#products">人气产品</a></li>
+        <li><a href="#news">品牌动态</a></li>
+        <li><a href="#voices">食客口碑</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">麻辣发酵风味零食</span>
+        <h1>任你糟，<span class="hl">越糟越有味</span></h1>
+        <p>任你糟是一群嗜辣如命的年轻人做出来的辣味零食品牌。我们相信，好味道需要在时间里慢慢发酵——糟辣、回甘、鲜香层层叠叠，一口咬下去，麻辣先到，余味悠长。任你糟，把街头巷尾的烟火气装进一包零食里。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#products">看看人气产品</a>
+          <a class="btn btn-ghost" href="#story">了解任你糟</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>12 年</strong><span>辣味研发经验</span></div>
+          <div><strong>26 款</strong><span>在售风味零食</span></div>
+          <div><strong>180 城</strong><span>线下零售覆盖</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1599909533731-4c2b3c7f2a9c?auto=format&fit=crop&w=1200&q=70" alt="任你糟麻辣辣味零食摆盘，红油鲜亮的糟辣小零食" loading="eager">
+        <figcaption class="hero-badge">糟辣 · 麻辣 · 鲜香 · 回甘</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 品牌故事 -->
+  <section class="section" id="story">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">品牌故事</span>
+        <h2>从一个巷口小摊开始的任你糟</h2>
+        <p class="lead">2014 年，任你糟的创始人从一坛自家腌的糟辣椒起家。那坛辣椒被街坊反复要走，后来干脆做成小包装分给朋友。十几年过去，坛子变成了车间，配方还是那个配方——真材实料的辣椒、老老实实的发酵、不偷懒的调味。</p>
+      </div>
+      <div class="grid-2">
+        <div>
+          <p>任你糟这个略带调侃的名字，来自老顾客的一句话：“你们这辣味，任你怎么糟，都好吃。”于是“任你糟”成了招牌，也成了一种态度：辣可以很讲究，也可以很放松；可以温柔回甘，也可以直冲脑门。任你糟辣味零食坚持选用当季辣椒与天然香辛料，用时间换取风味层次，不用香精讨好味觉。</p>
+          <p>今天的任你糟，已经把产品线从最初的糟辣酱扩展到干拌、卤味、脆爽小食等多个系列。每一款任你糟麻辣零食上市前，都要经过至少 20 轮盲测，从辣度、咸度、香气到咀嚼感逐项打分。我们不怕改，只怕不够好吃。</p>
+        </div>
+        <div>
+          <ul class="timeline">
+            <li>
+              <span class="year">2014 · 起点</span>
+              <h3>一坛糟辣椒</h3>
+              <p>创始人以家传配方腌制第一坛糟辣椒，在巷口小摊试卖，一周售罄。</p>
+            </li>
+            <li>
+              <span class="year">2017 · 品牌化</span>
+              <h3>任你糟正式注册</h3>
+              <p>从散装走向独立小包装，任你糟品牌正式成立，辣味零食进入标准化生产。</p>
+            </li>
+            <li>
+              <span class="year">2021 · 扩展</span>
+              <h3>三地风味实验室</h3>
+              <p>在成都、长沙、广州设立风味实验室，分别研究麻、辣、香的平衡表达。</p>
+            </li>
+            <li>
+              <span class="year">2026 · 现在</span>
+              <h3>26 款在售风味</h3>
+              <p>任你糟辣味零食覆盖全国 180 座城市，成为许多办公室和追剧夜的常备选择。</p>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 风味体系 -->
+  <section class="section" id="flavor" style="background:var(--bg-alt)">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">风味体系</span>
+        <h2>任你糟的四层风味结构</h2>
+        <p class="lead">任你糟认为，辣不是单一的刺激，而是一种可以被拆解、被设计的味觉结构。我们把每一口零食分成四层，让辣味有起伏、有回味。</p>
+      </div>
+      <div class="flavor-wrap">
+        <div>
+          <ul class="flavor-list">
+            <li>
+              <span class="flavor-num">01</span>
+              <div>
+                <h3>糟香打底</h3>
+                <p>发酵带来的复合酸香与微醺感，是任你糟区别于普通辣味零食的起点。</p>
+              </div>
+            </li>
+            <li>
+              <span class="flavor-num">02</span>
+              <div>
+                <h3>麻辣冲锋</h3>
+                <p>花椒的麻先行，辣椒的辣跟随，两者以不同节奏释放，让刺激不闷不糊。</p>
+              </div>
+            </li>
+            <li>
+              <span class="flavor-num">03</span>
+              <div>
+                <h3>鲜香托举</h3>
+                <p>天然香辛料与食材本味共同支撑中段，避免只剩下一味干辣。</p>
+              </div>
+            </li>
+            <li>
+              <span class="flavor-num">04</span>
+              <div>
+                <h3>回甘收尾</h3>
+                <p>辣度退去之后留下隐约的甜与香，让人忍不住再拆开下一包。</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+        <figure style="margin:0">
+          <img src="https://images.unsplash.com/photo-1583032015879-e5022cb87c3b?auto=format&fit=crop&w=1100&q=70" alt="任你糟风味体系中的辣椒与香辛料原料特写" loading="lazy" style="border-radius:22px;box-shadow:var(--shadow)">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 人气产品 -->
+  <section class="section" id="products">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">人气产品</span>
+        <h2>任你糟麻辣零食人气榜</h2>
+        <p class="lead">按口味偏好筛选，找到适合你的那一包。每一款任你糟辣味零食都采用独立小包装，方便随身携带，也方便分享。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="产品口味筛选">
+        <button class="chip active" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="ma" aria-pressed="false">麻辣</button>
+        <button class="chip" data-filter="zao" aria-pressed="false">糟辣</button>
+        <button class="chip" data-filter="lu" aria-pressed="false">卤香</button>
+        <button class="chip" data-filter="cui" aria-pressed="false">脆爽</button>
+      </div>
+      <div class="grid-3" id="productGrid">
+        <article class="card" data-cat="zao">
+          <img src="https://images.unsplash.com/photo-1601004890684-d8cbf643f5f2?auto=format&fit=crop&w=800&q=70" alt="任你糟糟辣小食，红亮糟辣椒搭配小食的包装展示" loading="lazy">
+          <div class="card-body">
+            <span class="tag">招牌 · 糟辣</span>
+            <h3>糟辣小食</h3>
+            <p>任你糟的起家之作。发酵糟辣椒裹住小食，酸香先到，辣味后至，越嚼越有回甘。</p>
+          </div>
+        </article>
+        <article class="card" data-cat="ma">
+          <img src="https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?auto=format&fit=crop&w=800&q=70" alt="任你糟麻辣干拌零食，表面撒满辣椒与花椒粉" loading="lazy">
+          <div class="card-body">
+            <span class="tag">热销 · 麻辣</span>
+            <h3>麻辣干拌</h3>
+            <p>现拌现封的干拌口感，花椒香直接，辣度中等偏上，适合配冰饮一起享用。</p>
+          </div>
+        </article>
+        <article class="card" data-cat="lu">
+          <img src="https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?auto=format&fit=crop&w=800&q=70" alt="任你糟卤香辣味零食，卤香入味的独立小包装" loading="lazy">
+          <div class="card-body">
+            <span class="tag">耐吃 · 卤香</span>
+            <h3>卤香小卤</h3>
+            <p>多种香辛料慢卤入味，辣度温和，香气饱满，任你糟里最容易一口接一口的一款。</p>
+          </div>
+        </article>
+        <article class="card" data-cat="cui">
+          <img src="https://images.unsplash.com/photo-1518977676601-b53f82aba655?auto=format&fit=crop&w=800&q=70" alt="任你糟脆爽辣味小食，咬开清脆有汁水的质感" loading="lazy">
+          <div class="card-body">
+            <span class="tag">清爽 · 脆爽</span>
+            <h3>脆爽辣脆</h3>
+            <p>追求咬下去那一声脆。低盐配方，辣中带鲜，适合当下午茶的小刺激。</p>
+          </div>
+        </article>
+        <article class="card" data-cat="ma">
+          <img src="https://images.unsplash.com/photo-1596040033229-a9821ebd058d?auto=format&fit=crop&w=800&q=70" alt="任你糟重辣系列零食，辣椒堆叠的重口味呈现" loading="lazy">
+          <div class="card-body">
+            <span class="tag">进阶 · 重辣</span>
+            <h3>重辣挑战款</h3>
+            <p>为嗜辣者准备。辣度分级明确，入口直接，余味干净，不作掩饰。</p>
+          </div>
+        </article>
+        <article class="card" data-cat="zao">
+          <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=800&q=70" alt="任你糟糟香拌饭小菜，与主食搭配的糟辣风味" loading="lazy">
+          <div class="card-body">
+            <span class="tag">百搭 · 糟香</span>
+            <h3>糟香拌酱</h3>
+            <p>拌饭、拌面、蘸菜都合适。任你糟希望它成为厨房里随手可用的那一勺。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 品牌动态 -->
+  <section class="section" id="news" style="background:var(--bg-alt)">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">品牌动态</span>
+        <h2>任你糟最近在忙什么</h2>
+        <p class="lead">产品迭代、线下活动、风味研究，关于任你糟辣味零食的最新进展，都放在这里。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1552566626-52f8b828add9?auto=format&fit=crop&w=800&q=70" alt="任你糟线下快闪店活动现场，年轻人品尝辣味零食" loading="lazy">
+          <div class="card-body">
+            <span class="tag">线下活动</span>
+            <h3>任你糟辣味巡游登陆三城</h3>
+            <p>2026 年冬季，任你糟在成都、长沙、武汉开启辣味巡游快闪，现场可试吃未上市新口味，并参与辣度分级挑战。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1556910103-1c02745aae4d?auto=format&fit=crop&w=800&q=70" alt="任你糟风味实验室中的研发场景，辣椒样本与记录表" loading="lazy">
+          <div class="card-body">
+            <span class="tag">风味研发</span>
+            <h3>第五代糟辣配方进入盲测</h3>
+            <p>任你糟风味实验室完成第五代糟辣基底的小范围盲测，发酵时间延长后，酸香更立体，辣度释放也更平缓。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1526318896980-cf78c088247c?auto=format&fit=crop&w=800&q=70" alt="任你糟环保包装升级，独立小包装设计展示" loading="lazy">
+          <div class="card-body">
+            <span class="tag">包装升级</span>
+            <h3>小包装减塑计划落地</h3>
+            <p>任你糟辣味零食全线小包装完成减塑升级，在保持密封性的前提下降低材料用量，同时优化了易撕口设计。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 食客口碑 -->
+  <section class="section" id="voices">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">食客口碑</span>
+        <h2>吃过任你糟的人这样说</h2>
+        <p class="lead">来自真实购买场景的反馈汇总。任你糟会认真读每一条评价，也会把合理的建议写进下一次配方调整里。</p>
+      </div>
+      <div class="grid-3">
+        <div class="quote">
+          <p>“第一次吃任你糟的糟辣小食，酸香很惊喜，不是那种一味猛辣，吃完嘴里还有回甜，办公室已经团购三次了。”</p>
+          <div class="who"><span class="avatar" aria-hidden="true">林</span>林女士 · 成都</div>
+        </div>
+        <div class="quote">
+          <p>“麻辣干拌配冰啤酒是夏夜标配。花椒的麻给得很实在，辣度也标得清楚，不用盲猜，这点很加分。”</p>
+          <div class="who"><span class="avatar" aria-hidden="true">周</span>周先生 · 长沙</div>
+        </div>
+        <div class="quote">
+          <p>“我不太能吃辣，卤香小卤刚好。香气足但不冲，独立小包装放包里很方便，追剧时来一包很解馋。”</p>
+          <div class="who"><span class="avatar" aria-hidden="true">陈</span>陈同学 · 武汉</div>
+        </div>
+        <div class="quote">
+          <p>“重辣挑战款是真的辣，但辣得干净，不会糊嘴。任你糟把辣度分级做出来了，朋友之间还能互相挑战。”</p>
+          <div class="who"><span class="avatar" aria-hidden="true">赵</span>赵先生 · 重庆</div>
+        </div>
+        <div class="quote">
+          <p>“糟香拌酱已经成了我家厨房常备。拌面的时候挖一勺，整碗味道都立起来了，比很多瓶装辣酱有层次。”</p>
+          <div class="who"><span class="avatar" aria-hidden="true">吴</span>吴女士 · 杭州</div>
+        </div>
+        <div class="quote">
+          <p>“脆爽辣脆的咬感很好，低盐配方对控盐的人友好。任你糟在细节上确实花了心思，包装也越做越好看。”</p>
+          <div class="who"><span class="avatar" aria-hidden="true">孙</span>孙女士 · 南京</div>
+        </div>
+      </div>
+      <div class="actions-row">
+        <button class="act-btn" id="likeBtn" aria-pressed="false">👍 点赞 <span id="likeCount">1286</span></button>
+        <button class="act-btn" id="saveBtn" aria-pressed="false">☆ 收藏本页</button>
+        <button class="act-btn" id="copyBtn">🔗 复制链接</button>
+        <button class="act-btn" id="shareBtn">📤 分享给朋友</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq" style="background:var(--bg-alt)">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2>关于任你糟辣味零食的问答</h2>
+        <p class="lead">关于辣度、配料、储存与购买，这里整理了大家问得最多的几个问题。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">任你糟的辣度是怎么分级的？<span class="ind" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>任你糟辣味零食采用五级辣度标识，从一级微辣到五级重辣，包装正面均有明确标注。分级依据包括辣椒品种、用量与花椒比例，并经过多轮试吃校准，方便不同接受度的人按需选择。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">“糟”是指什么工艺？<span class="ind" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>“糟”指发酵工艺。任你糟使用糟辣椒与天然香辛料共同发酵，形成复合酸香与微醺气息，这也是任你糟区别于普通辣味零食的核心风味来源。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">独立小包装开袋后如何保存？<span class="ind" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>建议开袋后尽快食用。若一次未吃完，请密封后冷藏，并在 24 小时内食用完毕，以保证口感和风味稳定。未开封产品请置于阴凉干燥处，避免阳光直射。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">任你糟有低盐或轻辣的选择吗？<span class="ind" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>有的。脆爽辣脆采用低盐配方，卤香小卤辣度温和，适合刚开始尝试辣味零食的人。选购时可以查看包装上的辣度与盐分提示，按自己习惯挑选。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">线下哪些渠道可以买到任你糟？<span class="ind" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>任你糟辣味零食目前覆盖全国 180 座城市的便利店、商超与零食集合店，也会在辣味巡游快闪现场提供试吃与购买。具体门店信息可关注品牌后续动态。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section" id="contact">
+    <div class="container">
+      <div class="cta">
+        <h2>把这一口够味的任你糟带回家</h2>
+        <p>无论你是嗜辣老手，还是刚开始探索辣味零食的新朋友，任你糟都准备了合适的辣度与风味。关注任你糟，第一时间收到新口味试吃与线下活动消息。</p>
+        <div class="hero-actions" style="justify-content:center">
+          <a class="btn btn-primary" href="#products">挑选我的口味</a>
+          <button class="btn btn-ghost" id="submitBtn" style="background:transparent;color:#fff;border-color:rgba(255,255,255,.55)">成为试吃官</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>任你糟</h3>
+        <p style="font-size:.9rem;color:rgba(233,217,223,.8);max-width:30em">任你糟辣味零食品牌，专注麻辣发酵风味研发，坚持真材实料与独立小包装，让每一口都够味、够爽、有回甘。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul class="footer-list">
+          <li><a href="#story">品牌故事</a></li>
+          <li><a href="#flavor">风味体系</a></li>
+          <li><a href="#products">人气产品</a></li>
+          <li><a href="#news">品牌动态</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系我们</h3>
+        <ul class="footer-list">
+          <li><a href="#voices">食客口碑</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">成为试吃官</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="copyright">© 2026 任你糟辣味零食 · 任你糟_任你糟潮流辣味零食_任你糟麻辣零食品牌</p>
+  </div>
+</footer>
+
+<button class="top-btn" id="topBtn" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "任你糟",
+  "alternateName": "任你糟辣味零食",
+  "description": "任你糟是一个主打麻辣鲜香与发酵风味的休闲零食品牌，提供糟辣、卤味、干拌等潮流辣味零食。",
+  "slogan": "越糟越有味",
+  "foundingDate": "2017",
+  "areaServed": "CN",
+  "url": "https://example.com/rennizao",
+  "logo": "https://images.unsplash.com/photo-1599909533731-4c2b3c7f2a9c?auto=format&fit=crop&w=400&q=70",
+  "sameAs": []
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && navLinks.classList.contains('open')){
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 产品筛选 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#productGrid .card');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){
+        c.classList.remove('active');
+        c.setAttribute('aria-pressed','false');
+      });
+      chip.classList.add('active');
+      chip.setAttribute('aria-pressed','true');
+      var f = chip.getAttribute('data-filter');
+      cards.forEach(function(card){
+        var show = (f === 'all') || (card.getAttribute('data-cat') === f);
+        card.classList.toggle('hidden', !show);
+      });
+    });
+  });
+
+  /* 点赞 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var liked = false;
+  var baseLike = 1286;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    likeBtn.classList.toggle('liked', liked);
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    likeCount.textContent = liked ? baseLike + 1 : baseLike;
+    showToast(liked ? '感谢点赞，这一口值得' : '已取消点赞');
+  });
+
+  /* 收藏 */
+  var saveBtn = document.getElementById('saveBtn');
+  var saved = false;
+  saveBtn.addEventListener('click', function(){
+    saved = !saved;
+    saveBtn.classList.toggle('saved', saved);
+    saveBtn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+    saveBtn.textContent = saved ? '★ 已收藏' : '☆ 收藏本页';
+    showToast(saved ? '已收藏，随时回来看看' : '已取消收藏');
+  });
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){ showToast('链接已复制，去分享给朋友吧'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){
+        fallbackCopy(url); done();
+      });
+    } else {
+      fallbackCopy(url); done();
+    }
+  });
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); }catch(e){}
+    document.body.removeChild(ta);
+  }
+
+  /* 分享 */
+  var shareBtn = document.getElementById('shareBtn');
+  shareBtn.addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({
+        title: '任你糟 · 越糟越有味',
+        text: '任你糟辣味零食，麻辣鲜香带回甘，试试看哪一款适合你。',
+        url: window.location.href
+      }).catch(function(){});
+    } else {
+      showToast('请点击右上角分享，或复制链接发送给朋友');
+    }
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var ans = q.nextElementSibling;
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+      ans.style.maxHeight = open ? ans.scrollHeight + 'px' : '0px';
+    });
+  });
+
+  /* 投稿入口弹窗（简单提示式） */
+  var submitBtn = document.getElementById('submitBtn');
+  submitBtn.addEventListener('click', function(){
+    showToast('试吃官报名已开放，请关注任你糟后续动态');
+  });
+
+  /* 回到顶部 */
+  var topBtn = document.getElementById('topBtn');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ topBtn.classList.add('show'); }
+    else { topBtn.classList.remove('show'); }
+  }, {passive:true});
+  topBtn.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+})();
+</script>
+</body>
+</html>
